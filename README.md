@@ -121,6 +121,8 @@
 | [rohunvora/x-research-skill](https://github.com/rohunvora/x-research-skill) | 1.1k ⭐ | X/Twitter research skill for Claude Code and OpenClaw. Agentic search, thread following, deep-dives, sourced briefings. |
 | [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw) | 1k ⭐ | Let Skills Evolve Collectively with Agentic Evolver |
 
+
+| [fendouai/viralforge](https://github.com/fendouai/ViralForge/tree/main/skills/viralforge) | 560 ⭐ | Local video structure analysis and editable project exports via CLI and MCP. |
 ## ⚡ Claude Code Optimization
 
 > CLAUDE.md configs, harness systems, and workflows that make Claude Code smarter and faster.
