@@ -120,6 +120,7 @@
 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 1.1k ⭐ | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
 | [rohunvora/x-research-skill](https://github.com/rohunvora/x-research-skill) | 1.1k ⭐ | X/Twitter research skill for Claude Code and OpenClaw. Agentic search, thread following, deep-dives, sourced briefings. |
 | [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw) | 1k ⭐ | Let Skills Evolve Collectively with Agentic Evolver |
+| [aistudio12/socialmediascraper-skills](https://github.com/aistudio12/socialmediascraper-skills) | 0 ⭐ | 20 MIT workflows for source-linked social research, creator comparisons, campaign reports and content briefs. Free to install; live data requires customer OAuth/API key and a prepaid API balance. [Website](https://socialmediascraper.org/). |
 
 ## ⚡ Claude Code Optimization
 
