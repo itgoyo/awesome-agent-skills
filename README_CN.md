@@ -120,6 +120,7 @@
 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 1.1k ⭐ | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
 | [rohunvora/x-research-skill](https://github.com/rohunvora/x-research-skill) | 1.1k ⭐ | X/Twitter research skill for Claude Code and OpenClaw. Agentic search, thread following, deep-dives, sourced briefings. |
 | [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw) | 1k ⭐ | Let Skills Evolve Collectively with Agentic Evolver |
+| [shisan12323/giky-api-visual-planner](https://github.com/shisan12323/giky-api-visual-planner) | 0 ⭐ | 20 项 Gemini CLI 视觉规划工作流，用 [Giky API](https://gikyapi.com/) 目录核对商品图、广告图与短片模型参数和费用。目录可公开查询，另行生成需预付额度。 |
 
 ## ⚡ Claude Code 优化
 
