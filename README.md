@@ -63,6 +63,7 @@
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's official open-source skills repo with production-grade examples |
 | [aitmpl.com/skills](https://www.aitmpl.com/skills) | Another skills aggregation site with categorized browsing and search |
 | [claudemarketplaces.com](https://claudemarketplaces.com/) | Claude-focused skills marketplace for high-quality community skills |
+| [SkillMaxx](https://skillmaxx.gilventures.ai/) | Free directory of agent skills, plugins and MCP servers, install-tested nightly in Claude Code, Codex, Cursor, Grok Build and Pi |
 
 ---
 
