@@ -235,6 +235,7 @@
 | [YuzeHao2023/Awesome-MCP-Servers](https://github.com/YuzeHao2023/Awesome-MCP-Servers) | 1k ⭐ | A curated list of Model Context Protocol (MCP) servers |
 | [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) | 1k ⭐ | A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing. |
 | [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | 1k ⭐ | A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters. |
+| [IMBAwallet/agent-mcp](https://github.com/IMBAwallet/agent-mcp) | — | MIT hosted MCP servers (keyless docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`) & Agent Skill for virtual Visa/Mastercard cards, 150+ country eSIMs, 20,000+ gift cards, and KYT screening (zero crypto withdrawals) |
 
 ## 🤖 Agent Frameworks & Harnesses
 
