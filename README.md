@@ -110,7 +110,8 @@
 | [YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill) | 1.5k ⭐ | AI skill for OpenClaw & Claude Code — recommend from 10000+ Nano Banana Pro (Gemini) image prompts. Smart search by use case, content remix, sample images. |
 | [Ceeon/videocut-skills](https://github.com/Ceeon/videocut-skills) | 1.5k ⭐ | 用 Claude Code Skills 做的视频剪辑 Agent |
 | [AvdLee/Swift-Concurrency-Agent-Skill](https://github.com/AvdLee/Swift-Concurrency-Agent-Skill) | 1.5k ⭐ | Add expert Swift Concurrency guidance to your AI coding tool (Agent Skills open format): safe concurrency, performance optimization, and Swift 6 migration. |
-| [badlogic/pi-skills](https://github.com/badlogic/pi-skills) | 1.4k ⭐ | Skills for pi coding agent (compatible with Claude Code and Codex CLI) |
+| [badlogic/pi-skills](https://github.com/badlogic
+| [mintdotgg/mint-threejs-skills](https://github.com/mintdotgg/mint-threejs-skills) | 128 ⭐ | MIT-licensed Agent Skills for building, inspecting, and debugging browser-based Three.js 3D apps, GLB viewers, and 3D asset workflows with Mint MCP. |/pi-skills) | 1.4k ⭐ | Skills for pi coding agent (compatible with Claude Code and Codex CLI) |
 | [samber/cc-skills-golang](https://github.com/samber/cc-skills-golang) | 1.4k ⭐ | 🧑‍🎨 A collection of Golang agentic skills that works |
 | [aaron-he-zhu/seo-geo-claude-skills](https://github.com/aaron-he-zhu/seo-geo-claude-skills) | 1.4k ⭐ | 20 SEO & GEO skills for Claude Code, Cursor, Codex, and 35+ AI agents. Keyword research, content writing, technical audits, rank tracking. CORE-EEAT + CITE frameworks. |
 | [iamzhihuix/skills-manage](https://github.com/iamzhihuix/skills-manage) | 1.3k ⭐ | Desktop app to manage AI coding agent skills across Claude Code, Cursor, Gemini CLI, Codex, and 20+ platforms from one place. |
