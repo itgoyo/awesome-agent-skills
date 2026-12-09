@@ -178,6 +178,7 @@
 | [CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp) | 8.9k ⭐ | Unity MCP acts as a bridge, allowing AI assistants (like Claude, Cursor) to interact directly with your Unity Editor via a local MCP (Model Context Protocol) Client. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity. |
 | [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) | 8.6k ⭐ | A Go implementation of the Model Context Protocol (MCP), enabling seamless integration between LLM applications and external data sources and tools. |
 | [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) | 8.3k ⭐ | Build effective agents using Model Context Protocol and simple workflow patterns |
+| [Tivrin/tivrin-claude-cursor-skills](https://github.com/Tivrin/tivrin-claude-cursor-skills) | - | Ready-to-install Claude Code Skill, Cursor/Windsurf/Copilot/Cline rules & ChatGPT OpenAPI 3.1 actions connected to 500,000+ live direct-employer jobs across 28 global markets via zero-auth MCP |
 | [modelcontextprotocol/modelcontextprotocol](https://github.com/modelcontextprotocol/modelcontextprotocol) | 7.9k ⭐ | Specification and documentation for the Model Context Protocol |
 | [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) | 6.7k ⭐ | A community driven registry service for Model Context Protocol (MCP) servers. |
 | [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) | 5.5k ⭐ | Awesome MCP Servers - A curated list of Model Context Protocol servers |
