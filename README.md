@@ -120,6 +120,7 @@
 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | 1.1k ⭐ | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
 | [rohunvora/x-research-skill](https://github.com/rohunvora/x-research-skill) | 1.1k ⭐ | X/Twitter research skill for Claude Code and OpenClaw. Agentic search, thread following, deep-dives, sourced briefings. |
 | [AMAP-ML/SkillClaw](https://github.com/AMAP-ML/SkillClaw) | 1k ⭐ | Let Skills Evolve Collectively with Agentic Evolver |
+| [FlicLabs/mcpmails-mcp](https://github.com/FlicLabs/mcpmails-mcp) | 0 ⭐ | 3 MIT Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`) + remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for real physical USPS mail (photo postcards, First-Class letters, Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM) and custom-domain email via Stripe or HTTP x402 Base USDC (`npx skills add FlicLabs/mcpmails-mcp`). |
 
 ## ⚡ Claude Code Optimization
 
