@@ -235,6 +235,7 @@
 | [YuzeHao2023/Awesome-MCP-Servers](https://github.com/YuzeHao2023/Awesome-MCP-Servers) | 1k ⭐ | A curated list of Model Context Protocol (MCP) servers |
 | [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) | 1k ⭐ | A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing. |
 | [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | 1k ⭐ | A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters. |
+| [SeoByAgents/seobyagents](https://github.com/SeoByAgents/seobyagents) | ![GitHub stars](https://img.shields.io/github/stars/SeoByAgents/seobyagents) | MIT client and skills for hosted SEO and AI-visibility MCP research; OAuth or API key, account activation and per-call pricing. |
 
 ## 🤖 Agent Frameworks & Harnesses
 
