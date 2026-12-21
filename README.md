@@ -235,6 +235,7 @@
 | [YuzeHao2023/Awesome-MCP-Servers](https://github.com/YuzeHao2023/Awesome-MCP-Servers) | 1k ⭐ | A curated list of Model Context Protocol (MCP) servers |
 | [nickclyde/duckduckgo-mcp-server](https://github.com/nickclyde/duckduckgo-mcp-server) | 1k ⭐ | A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing. |
 | [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | 1k ⭐ | A Model Context Protocol server to connect to MongoDB databases and MongoDB Atlas Clusters. |
+| [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) | - | Official plugin and hosted OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`) for traxy, an AI GTM engine for B2B teams (ICP lead prospecting from LinkedIn signals and outbound workflows). |
 
 ## 🤖 Agent Frameworks & Harnesses
 
