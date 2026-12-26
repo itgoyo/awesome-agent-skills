@@ -63,6 +63,7 @@
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic's official open-source skills repo with production-grade examples |
 | [aitmpl.com/skills](https://www.aitmpl.com/skills) | Another skills aggregation site with categorized browsing and search |
 | [claudemarketplaces.com](https://claudemarketplaces.com/) | Claude-focused skills marketplace for high-quality community skills |
+| [mcpmails.com/directory](https://mcpmails.com/directory) | Free open directory of 470+ MCP servers, Agent Skills (`SKILL.md`), plugins, and HTTP x402 APIs with JSON/RSS/`llms.txt` feeds and a zero-auth MCP server (`/mcp/directory`) |
 
 ---
 

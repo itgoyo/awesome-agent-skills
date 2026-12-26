@@ -63,6 +63,7 @@
 | [anthropics/skills](https://github.com/anthropics/skills) | Anthropic 官方开源技能仓库，包含生产级示例（文档处理、设计工具等） |
 | [aitmpl.com/skills](https://www.aitmpl.com/skills) | 技能聚合站，提供分类浏览和搜索，可作为 skillsmp 的补充 |
 | [claudemarketplaces.com](https://claudemarketplaces.com/) | Claude 专用技能市场，聚焦高质量社区技能 |
+| [mcpmails.com/directory](https://mcpmails.com/directory) | 免费开源的 MCP 服务器、Agent Skills（SKILL.md）、插件与 HTTP x402 API 目录（收录 470+ 项目，提供 JSON/RSS/llms.txt 与零认证 MCP 接口） |
 
 ---
 
